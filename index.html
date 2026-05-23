@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>S & H | Nuestra Boda</title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+  <!-- Tipografías -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- Música -->
+  <audio id="music" loop>
+    <source src="assets/music/perfect.mp3" type="audio/mp3">
+  </audio>
+
+  <!-- INTRO -->
+  <section id="intro">
+
+    <div class="overlay"></div>
+
+    <div class="envelope-container">
+
+      <div class="envelope" onclick="openInvitation()">
+
+        <div class="seal">
+          S & H
+        </div>
+
+      </div>
+
+      <p class="open-text">
+        Tienes una invitación especial...
+      </p>
+
+    </div>
+
+  </section>
+
+  <!-- INVITACIÓN -->
+  <main id="invitation">
+
+    <!-- HERO -->
+    <section class="hero">
+
+      <img src="fotos/foto-principal.JPG" class="hero-image"/>
+
+      <div class="hero-content">
+
+        <h1>
+          Helena Rodríguez López
+        </h1>
+
+        <h2>&</h2>
+
+        <h1>
+          Sergio León González
+        </h1>
+
+        <p class="date">
+          19 de diciembre de 2026
+        </p>
+
+        <p class="phrase">
+          “Los mejores momentos de la vida merecen ser compartidos,
+          y el de la nuestra queremos que sea contigo.”
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- CUENTA ATRÁS -->
+    <section class="countdown-section">
+
+      <h2>Cuenta atrás</h2>
+
+      <div id="countdown"></div>
+
+    </section>
+
+    <!-- TIMELINE -->
+    <section class="timeline">
+
+      <h2>El gran día</h2>
+
+      <div class="timeline-item">
+        <span>12:00</span>
+        <p>Ceremonia</p>
+      </div>
+
+      <div class="timeline-item">
+        <span>13:30</span>
+        <p>Cóctel</p>
+      </div>
+
+      <div class="timeline-item">
+        <span>15:00</span>
+        <p>Banquete</p>
+      </div>
+
+      <div class="timeline-item">
+        <span>18:00</span>
+        <p>Fiesta</p>
+      </div>
+
+      <div class="timeline-item">
+        <span>23:00</span>
+        <p>Prohibido volver a casa</p>
+      </div>
+
+    </section>
+
+    <!-- UBICACIONES -->
+    <section class="locations">
+
+      <h2>Ubicaciones</h2>
+
+      <div class="location-card">
+
+        <h3>Monasterio de San Juan de los Reyes</h3>
+
+        <p>12:00 · Toledo</p>
+
+        <a target="_blank"
+          href="https://maps.google.com/?q=Monasterio+de+San+Juan+de+los+Reyes+Toledo">
+          Cómo llegar
+        </a>
+
+      </div>
+
+      <div class="location-card">
+
+        <h3>Venta de Aires</h3>
+
+        <p>Celebración</p>
+
+        <a target="_blank"
+          href="https://maps.google.com/?q=Venta+de+Aires+Toledo">
+          Ver ubicación
+        </a>
+
+      </div>
+
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="gallery">
+
+      <h2>Nuestra historia</h2>
+
+      <div class="gallery-grid">
+
+        <img src="fotos/1.JPG">
+        <img src="fotos/2.JPG">
+        <img src="fotos/3.JPG">
+        <img src="fotos/4.JPG">
+
+      </div>
+
+    </section>
+
+    <!-- RSVP -->
+    <section class="rsvp">
+
+      <h2>Confirmar asistencia</h2>
+
+      <form action="https://formspree.io/f/TU_ID"
+            method="POST">
+
+        <input
+          type="text"
+          name="nombre"
+          placeholder="Nombre y apellidos"
+          required
+        />
+
+        <select name="asistencia">
+
+          <option>¿Asistirás?</option>
+          <option>Sí</option>
+          <option>No</option>
+
+        </select>
+
+        <input
+          type="number"
+          name="acompanantes"
+          placeholder="Número de asistentes"
+        />
+
+        <input
+          type="text"
+          name="alergias"
+          placeholder="Alergias o intolerancias"
+        />
+
+        <input
+          type="text"
+          name="cancion"
+          placeholder="¿Qué canción te hará bailar?"
+        />
+
+        <textarea
+          name="mensaje"
+          placeholder="Mensaje para los novios"
+        ></textarea>
+
+        <button type="submit">
+          Enviar confirmación
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
